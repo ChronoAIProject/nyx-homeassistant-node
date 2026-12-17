@@ -1,4 +1,4 @@
-ARG NYXID_VERSION=0.79.1
+ARG NYXID_VERSION=0.80.1
 
 FROM debian:trixie-slim
 

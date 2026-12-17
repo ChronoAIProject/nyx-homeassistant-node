@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.1-alpha.55
+
+- Bump bundled nyxid agent to 0.80.1 (auto-bumped by watch-nyxid workflow).
+
 ## 1.1.1-alpha.54
 
 - Bump bundled nyxid agent to 0.79.1 (auto-bumped by watch-nyxid workflow).
